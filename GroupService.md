@@ -124,7 +124,7 @@
   "success":"true",
   "entity":{
     "groups":[
-      {"gid":"1","icon":["群头像","多图"],"name":"群名称","comment":"群描述","users":["1","2"]}
+      {"id":"1","icon":["群头像","多图"],"name":"群名称","comment":"群描述","users":["1","2"]}
     ]
   }
 }
