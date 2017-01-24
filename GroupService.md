@@ -107,5 +107,27 @@
 
 </code></pre>
 
+# 5、与我相关的群
+<p>通过 token 获取与我相关的群</p>
+<pre><code>输入参数
+{
+  "sn": "sn_1",
+  "service": "group",
+  "method": "get_my_group",
+  "token":"token"
+}
 
+输出参数：
+成功：
+{
+  "sn":"sn_1",
+  "success":"true",
+  "entity":{
+    "groups":[
+      {"gid":"1","icon":["群头像","多图"],"name":"群名称","comment":"群描述","users":["1","2"]}
+    ]
+  }
+}
+
+</code></pre>
 
