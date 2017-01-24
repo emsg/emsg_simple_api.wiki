@@ -102,10 +102,7 @@
 成功：
 {
   "sn":"sn_1",
-  "success":"true",
-  "entity":{
-    "users":["全部成员列表",...]
-  }
+  "success":"true"
 }
 
 </code></pre>
