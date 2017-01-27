@@ -93,7 +93,7 @@
     "attrs":{
       "message_type":"notify",
       "action":"add",
-      "jid":"新成员jid"
+      "members":["新成员jid",...]
     }
   }
 }
