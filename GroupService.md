@@ -32,6 +32,26 @@
     "reason":"错误原因,提示给用户即可"
   }
 }
+
+--------------------
+群成员会收到如下推送：
+--------------------
+{
+  "envelope":{
+    "id":"xxxx",
+    "type":2,
+    "gid":"群id",
+    "from":"创建人jid",
+    "to":"群成员jid",
+    "ack":1
+  },
+  "payload":{
+    "attrs":{
+      "message_type":"notify",
+      "action":"create"
+    }
+  }
+}
 </code></pre>
 
 # 2、添加群成员
@@ -57,6 +77,26 @@
   }
 }
 
+--------------------
+群成员会收到如下推送：
+--------------------
+{
+  "envelope":{
+    "id":"xxxx",
+    "type":2,
+    "gid":"群id",
+    "from":"添加人jid",
+    "to":"群成员jid",
+    "ack":1
+  },
+  "payload":{
+    "attrs":{
+      "message_type":"notify",
+      "action":"add",
+      "jid":"新成员jid"
+    }
+  }
+}
 </code></pre>
 
 
@@ -105,6 +145,25 @@
   "success":"true"
 }
 
+--------------------
+群成员会收到如下推送：
+--------------------
+{
+  "envelope":{
+    "id":"xxxx",
+    "type":2,
+    "gid":"群id",
+    "from":"退出成员的jid",
+    "to":"群成员jid",
+    "ack":1
+  },
+  "payload":{
+    "attrs":{
+      "message_type":"notify",
+      "action":"del"
+    }
+  }
+}
 </code></pre>
 
 # 5、与我相关的群
